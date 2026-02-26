@@ -1,0 +1,125 @@
+<?php include('db_connect.php'); ?>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Electric Bill Management System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: url('assets/background.jpeg') no-repeat center center fixed;
+            background-size: cover;
+            min-height: 100vh;
+            position: relative;
+        }
+        
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.45);
+            z-index: 0;
+        }
+        
+        .content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .card {
+            background-color: rgba(255, 255, 255, 0.92);
+        }
+        
+        footer {
+            position: relative;
+            z-index: 1;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">⚡ Electric Bill Manager</a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <!-- Removed Home link -->
+                    <li class="nav-item"><a class="nav-link" href="customers.php">Customers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="meters.php">Meters</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bills.php">Bills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="payments.php">Payments</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-5 text-center text-white content">
+        <div class="container">
+            <h1 class="fw-bold mb-3">Welcome to Electric Bill Management System</h1>
+            <p class="lead">Manage customers, meters, bills, and payments efficiently in one place.</p>
+        </div>
+    </section>
+
+    <!-- Feature Cards -->
+    <div class="container content">
+        <div class="row text-center">
+            <div class="col-md-3 mb-4">
+                <div class="card shadow-sm border-0 rounded-4">
+                    <img src="assets/customers.jpeg" class="card-img-top rounded-top-4" alt="Customers">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Manage Customers</h5>
+                        <p class="card-text">Add and update customer details and connections.</p>
+                        <a href="customers.php" class="btn btn-primary">Go</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="card shadow-sm border-0 rounded-4">
+                    <img src="assets/meter.jpeg" class="card-img-top rounded-top-4" alt="Meters">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Monitor Meters</h5>
+                        <p class="card-text">Add and manage electric meter readings and connections.</p>
+                        <a href="meters.php" class="btn btn-primary">Go</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="card shadow-sm border-0 rounded-4">
+                    <img src="assets/bill.jpeg" class="card-img-top rounded-top-4" alt="Bills">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Generate Bills</h5>
+                        <p class="card-text">View, add, and manage monthly electricity bills.</p>
+                        <a href="bills.php" class="btn btn-primary">Go</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="card shadow-sm border-0 rounded-4">
+                    <img src="assets/payment.jpeg" class="card-img-top rounded-top-4" alt="Payments">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Track Payments</h5>
+                        <p class="card-text">Record customer payments and monitor pending bills.</p>
+                        <a href="payments.php" class="btn btn-primary">Go</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center mt-5 mb-3 text-light content">
+        &copy;
+        <?php echo date("Y"); ?> Electric Bill Management System
+    </footer>
+
+</body>
+
+</html>
